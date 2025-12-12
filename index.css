@@ -1,0 +1,55 @@
+.Nav{
+    background-color: darkgrey;
+    justify-content: center;
+    border: 15px solid darkgray;
+    display:flex;
+    align-items: center;
+    gap:20px;
+   
+    
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: bisque;
+}
+ .footer{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    background-color: darkgrey;
+    color:aqua;
+    text-align: center;
+    grid-row: 2;
+
+}
+.nav ul{
+    display: flex;
+    gap: 8px;
+    margin-right: 10px;
+}
+.Nav a{
+    text-decoration: none;
+    color: aqua;
+     justify-content:space-around;
+     gap: 20px;
+}
+
+img{
+
+    height:50vh;
+    position: relative;
+    float: left;
+}
+.form{
+    background-color: aqua;
+    border:5px solid black;
+    margin:20px;
+    justify-content:flex-end;
+    width:30%;
+    border-radius:5px;
+    float: right;
+
+}
+
+   
